@@ -1,0 +1,10 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7
+requests>=2.31
+lxml>=4.9
+html5lib>=1.1
+pyarrow>=12.0
+networkx>=3.0
+torch>=2.0
